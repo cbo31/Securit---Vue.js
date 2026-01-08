@@ -1,0 +1,68 @@
+:root {
+  background-color: silver;
+  font-family: system-ui, Sour Gummy, light;
+  text-transform: uppercase;
+}
+
+input {
+  font-size: 12px;
+  padding: 5px;
+
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 150px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 13px;
+}
+
+button {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(20, 123, 213);
+  width: 96px;
+  padding: 6px;
+}
+
+p {
+  font-size: 14px;
+  max-width: 300px;
+  text-align: center;
+}
+
+.bloc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 175px;
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 25px;
+
+  font-size: 9px;
+}
+
+.warning {
+  margin-bottom: 25px;
+  font-size: 16px;
+  color: rgb(210, 29, 29);
+}
