@@ -10,7 +10,7 @@
   const isError = ref();
 
   async function handleRegister() {
-    const res = await fetch("/check_name_pwd", {
+    const res = await fetch("/api/check_name_pwd", {
       method: "POST",
       headers: {
         'Content-Type' : "application/json",
@@ -23,7 +23,9 @@
       }),
     });
 
-    if ( res.status === 403 ) {
+    if ( res.status === 200 ) {
+      router.push('/login');
+    } else if ( res.status === 403 ) {
       isError.value = true;
     }
   }
@@ -40,16 +42,16 @@
     </div>
 
     <form @submit.prevent="handleRegister">
-      <div>{{ email }}</div>
+      <div class="email">{{ email }}</div>
 
       <label>nom</label>
       <input type="text" placeholder="ex : Toto" v-model="name" required>
 
       <label>password</label>
-      <input type="password" placeholder="********" v-model="pwd">
+      <input type="password" placeholder="🔐 ********" v-model="pwd">
 
       <label>confirm password</label>
-      <input type="password" placeholder="********" v-model="pwdConfirm">
+      <input type="password" placeholder="🔐 ********" v-model="pwdConfirm">
       <br>
 
       <button type="submit">créer</button>

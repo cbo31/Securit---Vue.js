@@ -11,7 +11,7 @@
   console.log("le mail de l'utilisateur est :", email);
 
   async function handleConnexion() {
-    const res = await fetch("/check_login_verify", {
+    const res = await fetch("/api/check_login_verify", {
       method: "POST",
       headers: {
         'Content-Type' : "application/json",
@@ -46,7 +46,7 @@
     </div>
 
     <form @submit.prevent="handleConnexion">
-      <p>Vérifiez votre boite mail et rentrez le code de confirmation</p>
+      <p class="description">Vérifiez votre boite mail et rentrez le code de confirmation</p>
 
       <label>code</label>
       <input type="text" placeholder="ex : 12345" v-model="code" required>

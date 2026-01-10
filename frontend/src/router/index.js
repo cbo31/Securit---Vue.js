@@ -7,11 +7,17 @@ import ForgottenPassword from '/src/views/ForgottenPassword.vue'
 import VisitList from '/src/views/VisitList.vue'
 import RegisterVerify from '/src/views/RegisterVerify.vue'
 import SetNamePassword from '/src/views/SetNamePassword.vue'
+import ForgottenPasswordVerify from '/src/views/ForgottenPasswordVerify.vue'
+import ResetPassword from '/src/views/ResetPassword.vue'
 
 const routes = [
   {
     path: '/',
     component: Login,
+  },
+  {
+    path:'/login',
+    component: Login
   },
   {
     path: '/login_verify',
@@ -22,21 +28,29 @@ const routes = [
     component: Register,
   },
   {
-    path: "/forgotten_password",
-    component: ForgottenPassword,
-  },
+    path: '/register_verify',
+    component: RegisterVerify
+  }, 
   {
     path: "/visit_list",
     component: VisitList,
   },
   {
-    path: '/register_verify',
-    component: RegisterVerify
-  }, 
-  {
     path: "/set_name_password",
     component: SetNamePassword,
-  }
+  },
+  {
+    path: "/forgotten_password",
+    component: ForgottenPassword,
+  },
+  {
+    path:'/forgotten_password_verify',
+    component: ForgottenPasswordVerify,
+  },
+  {
+    path:'/reset_password',
+    component: ResetPassword,
+  },
 ]
 
 const router = createRouter({

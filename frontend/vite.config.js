@@ -9,20 +9,8 @@ export default defineConfig({
     open: true,
     host: true,
     proxy: {
-      '/check_login' : {
-        target: 'http://localhost:3001',
-        changeOrigin: true,
-      },
-      "/check_email" : {
-        target: 'http://localhost:3001',
-        changeOrigin: true,
-      }, 
-      '/check_register_verify' : {
-        target: 'http://localhost:3001',
-        changeOrigin: true,
-      },
-      '/check_name_pwd' : {
-        target: 'http://localhost:3001',
+      '/api' : {
+        target: 'http://localhost:3002',
         changeOrigin: true,
       },
     }

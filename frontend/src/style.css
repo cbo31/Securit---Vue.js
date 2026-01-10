@@ -5,13 +5,13 @@
 }
 
 input {
-  font-size: 12px;
+  font-size: 13px;
   padding: 5px;
 
   border-radius: 6px;
   border: none;
   outline: none;
-  width: 150px;
+  width: 175px;
 }
 
 form {
@@ -20,23 +20,23 @@ form {
   align-items: center;
   gap: 10px;
 
-  font-size: 13px;
+  font-size: 15px;
 }
 
 button {
-  font-size: 10px;
+  font-size: 12px;
   text-transform: uppercase;
   color: white;
 
   border: none;
   border-radius: 6px;
   background-color: rgb(20, 123, 213);
-  width: 96px;
+  width: 120px;
   padding: 6px;
 }
 
 p {
-  font-size: 14px;
+  font-size: 15px;
   max-width: 300px;
   text-align: center;
 }
@@ -58,11 +58,20 @@ p {
 
   padding: 25px;
 
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .warning {
   margin-bottom: 25px;
   font-size: 16px;
   color: rgb(210, 29, 29);
+}
+
+.description {
+  font-size: 11px;
+  margin-bottom: 25px;
+}
+
+.email {
+  font-size: 11px;
 }

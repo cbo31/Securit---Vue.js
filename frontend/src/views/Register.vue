@@ -7,7 +7,7 @@
   const isError = ref(false);
 
   async function handleNext() {
-    const res = await fetch("/check_email", {
+    const res = await fetch("/api/check_email", {
       method: "POST",
       headers: {
         'Content-Type' : "application/json",

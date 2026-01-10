@@ -9,7 +9,7 @@ const isError = ref(false);
 const isCookie = ref(false);
 
 async function handleRegisterVerify() {
-  const res = await fetch("/check_register_verify", {
+  const res = await fetch("/api/check_register_verify", {
     method: "POST",
     headers: {
       'Content-Type' : "application/json",
@@ -42,7 +42,7 @@ async function handleRegisterVerify() {
     </div>
 
     <form @submit.prevent="handleRegisterVerify">
-      <p>rentrez le code envoyé par mail pour verifier votre adresse email</p>
+      <p class="description">rentrez le code envoyé par mail pour verifier votre adresse email</p>
 
       <label>code</label>
       <input type="text" placeholder="ex : 12345" v-model="code" required>
