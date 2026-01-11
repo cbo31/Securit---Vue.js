@@ -41,6 +41,10 @@ p {
   text-align: center;
 }
 
+v-table {
+  max-width: 1000px;
+}
+
 .bloc {
   display: flex;
   flex-direction: column;
