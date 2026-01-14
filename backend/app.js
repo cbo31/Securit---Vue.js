@@ -53,13 +53,13 @@ app.post("/api/check_login", async (req, res) => {
 
       const checkPwd = await bcrypt.compare(password, user.password);  // retourne un boolean si le mdp est vrai par rapport au hash
       if ( checkPwd ) {
-         sendMail( {
-            to: email,
-            subject: "Code de Verification",
-            html: `Votre code est : ${code}`,
-         });
+         // sendMail( {
+         //    to: email,
+         //    subject: "Code de Verification",
+         //    html: `Votre code est : ${code}`,
+         // });
          email2code[email] = code;
-         //console.log("email2code :", email2code);
+         console.log("email2code :", email2code);
 
          res.cookie('codeWait', "dummy", { maxAge: 60 * 1000 } );
          res.sendStatus(200);
@@ -100,13 +100,13 @@ app.post("/api/check_email", async(req, res) => {
       res.sendStatus(403);
    } else {
       const code = generateCode();
-      sendMail( {
-         to: email,
-         subject: "Code de Verification",
-         html: `Votre code est : ${code}`,
-      });
+      // sendMail( {
+      //    to: email,
+      //    subject: "Code de Verification",
+      //    html: `Votre code est : ${code}`,
+      // });
       email2code[email] = code;
-      //console.log("email2code :", email2code);
+      console.log("email2code :", email2code);
 
       res.cookie('codeWait', "dummy", { maxAge: 60 * 1000 } );
       res.sendStatus(200);
@@ -153,14 +153,14 @@ app.post('/api/check_forgotten_pwd', async (req, res) => {
 
    if ( user ) { 
       const code = generateCode();
-      sendMail( {
-         to: email,
-         subject: "Code de Verification",
-         html: `Votre code est : ${code}`,
-      });
+      // sendMail( {
+      //    to: email,
+      //    subject: "Code de Verification",
+      //    html: `Votre code est : ${code}`,
+      // });
       email2code[email] = code;
 
-      //console.log("code genere :", code);
+      console.log("code genere :", code);
       
       res.cookie('codeWait', "dummy", { maxAge: 60 * 1000 } );
       res.sendStatus(200);

@@ -32,7 +32,7 @@
 </script>
 
 
-<template>
+<!--<template>
   <div class="bloc">
     <img src="/src/assets/logo.png" class="logo"/>
 
@@ -55,5 +55,60 @@
       <router-link to="/register">Créer un compte</router-link>
       <router-link to="/forgotten_password">Mot de passe oublié ?</router-link>
     </div>
+  </div>
+</template>-->
+
+<template>
+  <div class="bloc">
+    <img src="/src/assets/logo.png" class="logo"/>
+
+    <div class="warning" v-if="isError"> 
+      Email ou Mot de passe incorrect
+    </div>
+
+    <v-sheet
+      width="325"
+      height="315"
+      elevation="16"
+      color="#f5f5f5"
+      rounded="lg"
+      class="d-flex justify-center flex-column"
+    >
+    
+    <v-form @submit.prevent="handleSignin">
+      <v-text-field
+        v-model="email"
+        label="EMAIL"
+        variant="outlined"
+        width="225"
+        density="compact"
+        class="mb-3"
+      ></v-text-field>
+      <v-text-field
+        v-model="pwd"
+        label="PASSWORD"
+        variant="outlined"
+        width="225"
+        density="compact"
+        class="mb-6"
+      ></v-text-field>
+
+      <div >
+        <v-btn
+        color="#0d72e1"
+        width="100"
+        type="submit"
+        >
+        sign in
+        </v-btn>
+      </div>
+    </v-form>
+    
+
+    <div class="option">
+      <router-link to="/register">Créer un compte</router-link>
+      <router-link to="/forgotten_password">Mot de passe oublié ?</router-link>
+    </div>
+    </v-sheet>
   </div>
 </template>

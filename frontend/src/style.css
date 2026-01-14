@@ -60,7 +60,7 @@ v-table {
   flex-direction: column;
   align-items: center;
 
-  padding: 25px;
+  /*padding: 25px;*/
 
   font-size: 11px;
 }
