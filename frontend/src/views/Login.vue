@@ -66,49 +66,55 @@
       Email ou Mot de passe incorrect
     </div>
 
+    <h1 class="mb-8"> signin </h1>
+
     <v-sheet
-      width="325"
-      height="315"
+      width="315"
+      height="305"
       elevation="16"
-      color="#f5f5f5"
+      color="rgba(245, 245, 245, 0.9)"
       rounded="lg"
-      class="d-flex justify-center flex-column"
+      class="d-flex justify-center align-center flex-column pa-6"
     >
-    
-    <v-form @submit.prevent="handleSignin">
-      <v-text-field
-        v-model="email"
-        label="EMAIL"
-        variant="outlined"
-        width="225"
-        density="compact"
-        class="mb-3"
-      ></v-text-field>
-      <v-text-field
-        v-model="pwd"
-        label="PASSWORD"
-        variant="outlined"
-        width="225"
-        density="compact"
-        class="mb-6"
-      ></v-text-field>
 
-      <div >
-        <v-btn
-        color="#0d72e1"
-        width="100"
-        type="submit"
-        >
-        sign in
-        </v-btn>
+      <v-form @submit.prevent="handleSignin" class="w-100">
+        <v-text-field
+          v-model="email"
+          placeholder="securit@gmail.com"
+          label="EMAIL"
+          variant="outlined"
+          width="225"
+          density="compact"
+          class="mx-auto"
+        ></v-text-field>
+
+        <v-text-field
+          v-model="password"
+          label="PASSWORD"
+          variant="outlined"
+          width="225"
+          density="compact"
+          class="mx-auto"
+        ></v-text-field>
+
+        <br>
+
+        <div class="d-flex justify-center mb-8">
+          <v-btn
+          color="#0d72e1"
+          width="100"
+          type="submit"
+          >
+          sign in
+          </v-btn>
+        </div>
+      </v-form>
+      
+
+      <div class="option">
+        <router-link to="/register">Créer un compte</router-link>
+        <router-link to="/forgotten_password">Mot de passe oublié ?</router-link>
       </div>
-    </v-form>
-    
-
-    <div class="option">
-      <router-link to="/register">Créer un compte</router-link>
-      <router-link to="/forgotten_password">Mot de passe oublié ?</router-link>
-    </div>
     </v-sheet>
   </div>
 </template>
